@@ -1,0 +1,68 @@
+body{
+    background-color: darkred;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 175px;
+    color: white;
+}
+
+.card-img {
+    width: 400px;
+    height: auto;
+    color: white;
+    border-radius: 15px;
+}
+
+.card-text {
+    font-size: 40px;
+    color: white;
+}
+
+
+
+
+
+
+.content-vnizu {
+    margin-top: 25px;
+    font-size: 20px;
+    list-style: none;
+    color: white;
+    margin: 25px auto 0;
+    display: flex;
+    gap: 20px;
+}
+
+
+.topic {
+    background-color: #6d0000;
+    border: 2px solid rgb(63, 0, 0);
+    border-radius: 16px;
+    padding: 20px 24px;
+    text-align: center;
+}
+
+.topic li {
+    margin-bottom: 12px; 
+}
+
+.dotted-title {
+    display: inline-block;
+    border-bottom: 2px #333;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    list-style: none;
+    color: white;
+}
+
+ul {
+    font-size: 20px;
+    color: white;
+    list-style: none;
+    padding-left: 0px;
+}
+
